@@ -25,7 +25,3 @@ It avoids frameworks and external libraries, keeping everything simple and reada
    cd just-4-us
 2. Open index.html in a browser.
 
-
-## Author
-Email: nayan.sarania.work@gmail.com
-
